@@ -26,7 +26,7 @@ sql/validasi_kpi.sql        SQL pembanding untuk menguji KPI
 ## Pemenuhan persyaratan (per dashboard)
 | Komponen | Northwind | Classic Models |
 |---|---|---|
-| KPI (min 3) | 6 | 6 |
+| KPI (min 3) | 5 | 5 |
 | Visualisasi (min 3) | 7 (garis, batang, scatter, histogram) | 8 (garis, batang, heatmap, scatter, histogram) |
 | Filter (min 2) | tanggal, negara, kategori, pegawai | tanggal, product line, negara, status |
 | Tabel | ringkasan kategori, pelanggan teratas, ketepatan pengiriman + unduh CSV | ringkasan product line + unduh CSV |
